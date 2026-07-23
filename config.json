@@ -1,0 +1,24 @@
+{
+  "BOT_TOKEN": "8768470082:AAF25LdCkMbPiqEyn_byqjW6PEY0cGS3G8U",
+  "CHAT_ID": "1332649303",
+  "CHECK_INTERVAL_SECONDS": 300,
+  "SOURCES": [
+    {
+      "name": "Schadeautos",
+      "type": "schadeautos",
+      "url": "https://www.schadeautos.nl/nl/",
+      "enabled": true
+    }
+  ],
+  "FILTERS": {
+    "models": [
+      "toyota aygo",
+      "citroen c1",
+      "peugeot 107",
+      "volkswagen up",
+      "vw up",
+      "volkswagen polo",
+      "vw polo"
+    ]
+  }
+}
